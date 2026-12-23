@@ -1,0 +1,1727 @@
+{
+  "source": "Real retailrocket export",
+  "events": 2756101,
+  "users": 1407580,
+  "stages": [
+    "view",
+    "cart",
+    "purchase"
+  ],
+  "funnel": {
+    "sessions": 1761675,
+    "view": 1755781,
+    "cart": 36675,
+    "purchase": 10721
+  },
+  "device": [
+    {
+      "device": "unknown",
+      "sessions": 1761675,
+      "view": 1755781,
+      "cart": 36675,
+      "purchase": 10721
+    }
+  ],
+  "traffic": [
+    {
+      "source": "unknown",
+      "sessions": 1761675,
+      "view": 1755781,
+      "cart": 36675,
+      "purchase": 10721
+    }
+  ],
+  "cohorts": [
+    {
+      "cohort": "2015-04-27",
+      "age": 0,
+      "active": 7865,
+      "size": 7865,
+      "retention": 1.0,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 1,
+      "active": 749,
+      "size": 7865,
+      "retention": 0.09523204068658614,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 2,
+      "active": 322,
+      "size": 7865,
+      "retention": 0.040940877304513665,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 3,
+      "active": 239,
+      "size": 7865,
+      "retention": 0.03038779402415766,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 4,
+      "active": 166,
+      "size": 7865,
+      "retention": 0.021106166560712014,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 5,
+      "active": 146,
+      "size": 7865,
+      "retention": 0.01856325492689129,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 6,
+      "active": 127,
+      "size": 7865,
+      "retention": 0.0161474888747616,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 7,
+      "active": 120,
+      "size": 7865,
+      "retention": 0.015257469802924348,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 8,
+      "active": 96,
+      "size": 7865,
+      "retention": 0.012205975842339479,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 9,
+      "active": 87,
+      "size": 7865,
+      "retention": 0.011061665607120153,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 10,
+      "active": 100,
+      "size": 7865,
+      "retention": 0.012714558169103624,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 11,
+      "active": 87,
+      "size": 7865,
+      "retention": 0.011061665607120153,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 12,
+      "active": 82,
+      "size": 7865,
+      "retention": 0.010425937698664971,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 13,
+      "active": 75,
+      "size": 7865,
+      "retention": 0.009535918626827717,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 14,
+      "active": 60,
+      "size": 7865,
+      "retention": 0.007628734901462174,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 15,
+      "active": 57,
+      "size": 7865,
+      "retention": 0.007247298156389066,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 16,
+      "active": 52,
+      "size": 7865,
+      "retention": 0.006611570247933884,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 17,
+      "active": 66,
+      "size": 7865,
+      "retention": 0.008391608391608392,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 18,
+      "active": 46,
+      "size": 7865,
+      "retention": 0.005848696757787667,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-04-27",
+      "age": 19,
+      "active": 48,
+      "size": 7865,
+      "retention": 0.006102987921169739,
+      "partial_first_week": true
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 0,
+      "active": 71389,
+      "size": 71389,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 1,
+      "active": 3425,
+      "size": 71389,
+      "retention": 0.047976579024779725,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 2,
+      "active": 1988,
+      "size": 71389,
+      "retention": 0.02784742747482105,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 3,
+      "active": 1472,
+      "size": 71389,
+      "retention": 0.020619423160430878,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 4,
+      "active": 1170,
+      "size": 71389,
+      "retention": 0.01638907955007074,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 5,
+      "active": 916,
+      "size": 71389,
+      "retention": 0.012831108434072477,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 6,
+      "active": 910,
+      "size": 71389,
+      "retention": 0.012747061872277242,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 7,
+      "active": 808,
+      "size": 71389,
+      "retention": 0.011318270321758254,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 8,
+      "active": 720,
+      "size": 71389,
+      "retention": 0.010085587415428147,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 9,
+      "active": 719,
+      "size": 71389,
+      "retention": 0.010071579655128941,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 10,
+      "active": 650,
+      "size": 71389,
+      "retention": 0.009105044194483745,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 11,
+      "active": 645,
+      "size": 71389,
+      "retention": 0.009035005392987716,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 12,
+      "active": 551,
+      "size": 71389,
+      "retention": 0.0077182759248623735,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 13,
+      "active": 461,
+      "size": 71389,
+      "retention": 0.0064575774979338555,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 14,
+      "active": 437,
+      "size": 71389,
+      "retention": 0.006121391250752917,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 15,
+      "active": 451,
+      "size": 71389,
+      "retention": 0.006317499894941798,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 16,
+      "active": 433,
+      "size": 71389,
+      "retention": 0.006065360209556094,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 17,
+      "active": 403,
+      "size": 71389,
+      "retention": 0.0056451274005799214,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-04",
+      "age": 18,
+      "active": 437,
+      "size": 71389,
+      "retention": 0.006121391250752917,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 0,
+      "active": 76662,
+      "size": 76662,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 1,
+      "active": 3275,
+      "size": 76662,
+      "retention": 0.042719991651665755,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 2,
+      "active": 1592,
+      "size": 76662,
+      "retention": 0.020766481438000573,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 3,
+      "active": 1265,
+      "size": 76662,
+      "retention": 0.016501004408964026,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 4,
+      "active": 926,
+      "size": 76662,
+      "retention": 0.012078996112806866,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 5,
+      "active": 851,
+      "size": 76662,
+      "retention": 0.01110067569330307,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 6,
+      "active": 767,
+      "size": 76662,
+      "retention": 0.010004956823458819,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 7,
+      "active": 635,
+      "size": 76662,
+      "retention": 0.008283112885132138,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 8,
+      "active": 705,
+      "size": 76662,
+      "retention": 0.009196211943335681,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 9,
+      "active": 571,
+      "size": 76662,
+      "retention": 0.007448279460488899,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 10,
+      "active": 586,
+      "size": 76662,
+      "retention": 0.007643943544389659,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 11,
+      "active": 432,
+      "size": 76662,
+      "retention": 0.005635125616341864,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 12,
+      "active": 443,
+      "size": 76662,
+      "retention": 0.005778612611202421,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 13,
+      "active": 384,
+      "size": 76662,
+      "retention": 0.005009000547859435,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 14,
+      "active": 394,
+      "size": 76662,
+      "retention": 0.005139443270459941,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 15,
+      "active": 396,
+      "size": 76662,
+      "retention": 0.005165531814980042,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 16,
+      "active": 335,
+      "size": 76662,
+      "retention": 0.004369831207116955,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-11",
+      "age": 17,
+      "active": 375,
+      "size": 76662,
+      "retention": 0.004891602097518979,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 0,
+      "active": 78427,
+      "size": 78427,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 1,
+      "active": 2731,
+      "size": 78427,
+      "retention": 0.03482219133716705,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 2,
+      "active": 1501,
+      "size": 78427,
+      "retention": 0.01913881698904714,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 3,
+      "active": 1000,
+      "size": 78427,
+      "retention": 0.012750710852130006,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 4,
+      "active": 881,
+      "size": 78427,
+      "retention": 0.011233376260726536,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 5,
+      "active": 786,
+      "size": 78427,
+      "retention": 0.010022058729774184,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 6,
+      "active": 658,
+      "size": 78427,
+      "retention": 0.008389967740701543,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 7,
+      "active": 658,
+      "size": 78427,
+      "retention": 0.008389967740701543,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 8,
+      "active": 599,
+      "size": 78427,
+      "retention": 0.007637675800425874,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 9,
+      "active": 580,
+      "size": 78427,
+      "retention": 0.007395412294235404,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 10,
+      "active": 440,
+      "size": 78427,
+      "retention": 0.005610312774937203,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 11,
+      "active": 423,
+      "size": 78427,
+      "retention": 0.005393550690450993,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 12,
+      "active": 385,
+      "size": 78427,
+      "retention": 0.004909023678070053,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 13,
+      "active": 385,
+      "size": 78427,
+      "retention": 0.004909023678070053,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 14,
+      "active": 367,
+      "size": 78427,
+      "retention": 0.004679510882731712,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 15,
+      "active": 335,
+      "size": 78427,
+      "retention": 0.004271488135463552,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-18",
+      "age": 16,
+      "active": 428,
+      "size": 78427,
+      "retention": 0.005457304244711643,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 0,
+      "active": 73231,
+      "size": 73231,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 1,
+      "active": 2477,
+      "size": 73231,
+      "retention": 0.03382447324220617,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 2,
+      "active": 1178,
+      "size": 73231,
+      "retention": 0.016086083762341084,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 3,
+      "active": 897,
+      "size": 73231,
+      "retention": 0.01224891098032254,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 4,
+      "active": 762,
+      "size": 73231,
+      "retention": 0.01040542939465527,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 5,
+      "active": 648,
+      "size": 73231,
+      "retention": 0.008848711611202906,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 6,
+      "active": 625,
+      "size": 73231,
+      "retention": 0.008534636970681814,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 7,
+      "active": 558,
+      "size": 73231,
+      "retention": 0.007619723887424724,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 8,
+      "active": 559,
+      "size": 73231,
+      "retention": 0.007633379306577815,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 9,
+      "active": 395,
+      "size": 73231,
+      "retention": 0.005393890565470907,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 10,
+      "active": 392,
+      "size": 73231,
+      "retention": 0.005352924308011635,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 11,
+      "active": 365,
+      "size": 73231,
+      "retention": 0.00498422799087818,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 12,
+      "active": 361,
+      "size": 73231,
+      "retention": 0.004929606314265816,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 13,
+      "active": 368,
+      "size": 73231,
+      "retention": 0.005025194248337452,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 14,
+      "active": 319,
+      "size": 73231,
+      "retention": 0.004356078709835998,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-05-25",
+      "age": 15,
+      "active": 350,
+      "size": 73231,
+      "retention": 0.004779396703581816,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 0,
+      "active": 72714,
+      "size": 72714,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 1,
+      "active": 2444,
+      "size": 72714,
+      "retention": 0.03361113403196083,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 2,
+      "active": 1295,
+      "size": 72714,
+      "retention": 0.017809500233792668,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 3,
+      "active": 920,
+      "size": 72714,
+      "retention": 0.012652309046400969,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 4,
+      "active": 717,
+      "size": 72714,
+      "retention": 0.009860549550292929,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 5,
+      "active": 689,
+      "size": 72714,
+      "retention": 0.00947547927496768,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 6,
+      "active": 620,
+      "size": 72714,
+      "retention": 0.008526556096487609,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 7,
+      "active": 562,
+      "size": 72714,
+      "retention": 0.007728910526171026,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 8,
+      "active": 475,
+      "size": 72714,
+      "retention": 0.006532442170696152,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 9,
+      "active": 415,
+      "size": 72714,
+      "retention": 0.0057072915807134805,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 10,
+      "active": 353,
+      "size": 72714,
+      "retention": 0.0048546359710647195,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 11,
+      "active": 368,
+      "size": 72714,
+      "retention": 0.005060923618560387,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 12,
+      "active": 346,
+      "size": 72714,
+      "retention": 0.004758368402233408,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 13,
+      "active": 311,
+      "size": 72714,
+      "retention": 0.004277030558076849,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-01",
+      "age": 14,
+      "active": 326,
+      "size": 72714,
+      "retention": 0.004483318205572517,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 0,
+      "active": 66586,
+      "size": 66586,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 1,
+      "active": 2285,
+      "size": 66586,
+      "retention": 0.03431652299282131,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 2,
+      "active": 1102,
+      "size": 66586,
+      "retention": 0.016550025530892378,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 3,
+      "active": 776,
+      "size": 66586,
+      "retention": 0.011654101462769951,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 4,
+      "active": 721,
+      "size": 66586,
+      "retention": 0.010828102003424144,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 5,
+      "active": 553,
+      "size": 66586,
+      "retention": 0.008305049109422402,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 6,
+      "active": 536,
+      "size": 66586,
+      "retention": 0.008049740185624606,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 7,
+      "active": 430,
+      "size": 66586,
+      "retention": 0.006457813954885411,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 8,
+      "active": 375,
+      "size": 66586,
+      "retention": 0.005631814495539603,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 9,
+      "active": 303,
+      "size": 66586,
+      "retention": 0.004550506112395999,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 10,
+      "active": 340,
+      "size": 66586,
+      "retention": 0.005106178475955907,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 11,
+      "active": 314,
+      "size": 66586,
+      "retention": 0.004715706004265161,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 12,
+      "active": 259,
+      "size": 66586,
+      "retention": 0.0038897065449193524,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-08",
+      "age": 13,
+      "active": 306,
+      "size": 66586,
+      "retention": 0.004595560628360316,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 0,
+      "active": 69757,
+      "size": 69757,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 1,
+      "active": 2329,
+      "size": 69757,
+      "retention": 0.033387330303768795,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 2,
+      "active": 1142,
+      "size": 69757,
+      "retention": 0.01637111687715928,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 3,
+      "active": 940,
+      "size": 69757,
+      "retention": 0.013475350144071562,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 4,
+      "active": 709,
+      "size": 69757,
+      "retention": 0.01016385452356036,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 5,
+      "active": 628,
+      "size": 69757,
+      "retention": 0.009002680734549937,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 6,
+      "active": 483,
+      "size": 69757,
+      "retention": 0.006924036297432516,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 7,
+      "active": 458,
+      "size": 69757,
+      "retention": 0.006565649325515719,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 8,
+      "active": 402,
+      "size": 69757,
+      "retention": 0.005762862508422094,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 9,
+      "active": 373,
+      "size": 69757,
+      "retention": 0.00534713362099861,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 10,
+      "active": 359,
+      "size": 69757,
+      "retention": 0.0051464369167252035,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 11,
+      "active": 303,
+      "size": 69757,
+      "retention": 0.004343650099631578,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-15",
+      "age": 12,
+      "active": 345,
+      "size": 69757,
+      "retention": 0.004945740212451797,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 0,
+      "active": 68400,
+      "size": 68400,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 1,
+      "active": 2304,
+      "size": 68400,
+      "retention": 0.03368421052631579,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 2,
+      "active": 1166,
+      "size": 68400,
+      "retention": 0.017046783625730994,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 3,
+      "active": 816,
+      "size": 68400,
+      "retention": 0.011929824561403509,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 4,
+      "active": 701,
+      "size": 68400,
+      "retention": 0.010248538011695906,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 5,
+      "active": 515,
+      "size": 68400,
+      "retention": 0.007529239766081872,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 6,
+      "active": 459,
+      "size": 68400,
+      "retention": 0.006710526315789474,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 7,
+      "active": 381,
+      "size": 68400,
+      "retention": 0.005570175438596491,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 8,
+      "active": 378,
+      "size": 68400,
+      "retention": 0.005526315789473684,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 9,
+      "active": 343,
+      "size": 68400,
+      "retention": 0.005014619883040936,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 10,
+      "active": 305,
+      "size": 68400,
+      "retention": 0.00445906432748538,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-22",
+      "age": 11,
+      "active": 354,
+      "size": 68400,
+      "retention": 0.005175438596491228,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-29",
+      "age": 0,
+      "active": 68147,
+      "size": 68147,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-29",
+      "age": 1,
+      "active": 2343,
+      "size": 68147,
+      "retention": 0.03438155751537118,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-29",
+      "age": 2,
+      "active": 1136,
+      "size": 68147,
+      "retention": 0.016669846068058755,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-29",
+      "age": 3,
+      "active": 860,
+      "size": 68147,
+      "retention": 0.012619777833213495,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-29",
+      "age": 4,
+      "active": 631,
+      "size": 68147,
+      "retention": 0.009259395131113622,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-29",
+      "age": 5,
+      "active": 536,
+      "size": 68147,
+      "retention": 0.007865349905351666,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-29",
+      "age": 6,
+      "active": 448,
+      "size": 68147,
+      "retention": 0.00657402380148796,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-29",
+      "age": 7,
+      "active": 375,
+      "size": 68147,
+      "retention": 0.00550281010169193,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-29",
+      "age": 8,
+      "active": 359,
+      "size": 68147,
+      "retention": 0.005268023537353075,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-29",
+      "age": 9,
+      "active": 318,
+      "size": 68147,
+      "retention": 0.004666382966234757,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-06-29",
+      "age": 10,
+      "active": 364,
+      "size": 68147,
+      "retention": 0.005341394338708967,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-06",
+      "age": 0,
+      "active": 83944,
+      "size": 83944,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-06",
+      "age": 1,
+      "active": 2320,
+      "size": 83944,
+      "retention": 0.027637472600781473,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-06",
+      "age": 2,
+      "active": 1222,
+      "size": 83944,
+      "retention": 0.014557323930239207,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-06",
+      "age": 3,
+      "active": 763,
+      "size": 83944,
+      "retention": 0.00908939292861908,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-06",
+      "age": 4,
+      "active": 620,
+      "size": 83944,
+      "retention": 0.007385876298484704,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-06",
+      "age": 5,
+      "active": 490,
+      "size": 83944,
+      "retention": 0.005837224816544363,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-06",
+      "age": 6,
+      "active": 425,
+      "size": 83944,
+      "retention": 0.005062899075574192,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-06",
+      "age": 7,
+      "active": 438,
+      "size": 83944,
+      "retention": 0.005217764223768227,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-06",
+      "age": 8,
+      "active": 345,
+      "size": 83944,
+      "retention": 0.0041098827789955205,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-06",
+      "age": 9,
+      "active": 424,
+      "size": 83944,
+      "retention": 0.005050986371866959,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-13",
+      "age": 0,
+      "active": 80563,
+      "size": 80563,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-13",
+      "age": 1,
+      "active": 2387,
+      "size": 80563,
+      "retention": 0.029628986010947954,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-13",
+      "age": 2,
+      "active": 1042,
+      "size": 80563,
+      "retention": 0.012933977135906062,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-13",
+      "age": 3,
+      "active": 719,
+      "size": 80563,
+      "retention": 0.008924692476695258,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-13",
+      "age": 4,
+      "active": 539,
+      "size": 80563,
+      "retention": 0.006690416196020506,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-13",
+      "age": 5,
+      "active": 504,
+      "size": 80563,
+      "retention": 0.006255973585889304,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-13",
+      "age": 6,
+      "active": 458,
+      "size": 80563,
+      "retention": 0.0056849918697168675,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-13",
+      "age": 7,
+      "active": 388,
+      "size": 80563,
+      "retention": 0.004816106649454464,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-13",
+      "age": 8,
+      "active": 408,
+      "size": 80563,
+      "retention": 0.005064359569529437,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-20",
+      "age": 0,
+      "active": 88261,
+      "size": 88261,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-20",
+      "age": 1,
+      "active": 2816,
+      "size": 88261,
+      "retention": 0.0319053715684164,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-20",
+      "age": 2,
+      "active": 1101,
+      "size": 88261,
+      "retention": 0.01247436580142985,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-20",
+      "age": 3,
+      "active": 777,
+      "size": 88261,
+      "retention": 0.008803435265859213,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-20",
+      "age": 4,
+      "active": 645,
+      "size": 88261,
+      "retention": 0.007307870973589694,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-20",
+      "age": 5,
+      "active": 543,
+      "size": 88261,
+      "retention": 0.006152207656835975,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-20",
+      "age": 6,
+      "active": 457,
+      "size": 88261,
+      "retention": 0.005177824860357349,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-20",
+      "age": 7,
+      "active": 509,
+      "size": 88261,
+      "retention": 0.005766986551251402,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-27",
+      "age": 0,
+      "active": 73190,
+      "size": 73190,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-27",
+      "age": 1,
+      "active": 1920,
+      "size": 73190,
+      "retention": 0.02623309195245252,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-27",
+      "age": 2,
+      "active": 873,
+      "size": 73190,
+      "retention": 0.011927858997130756,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-27",
+      "age": 3,
+      "active": 705,
+      "size": 73190,
+      "retention": 0.00963246345129116,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-27",
+      "age": 4,
+      "active": 584,
+      "size": 73190,
+      "retention": 0.007979232135537641,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-27",
+      "age": 5,
+      "active": 484,
+      "size": 73190,
+      "retention": 0.006612925263014073,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-07-27",
+      "age": 6,
+      "active": 451,
+      "size": 73190,
+      "retention": 0.006162043995081295,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-03",
+      "age": 0,
+      "active": 67081,
+      "size": 67081,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-03",
+      "age": 1,
+      "active": 1787,
+      "size": 67081,
+      "retention": 0.026639435905845173,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-03",
+      "age": 2,
+      "active": 865,
+      "size": 67081,
+      "retention": 0.012894858454704014,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-03",
+      "age": 3,
+      "active": 621,
+      "size": 67081,
+      "retention": 0.009257464855920454,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-03",
+      "age": 4,
+      "active": 515,
+      "size": 67081,
+      "retention": 0.007677285669563662,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-03",
+      "age": 5,
+      "active": 561,
+      "size": 67081,
+      "retention": 0.00836302380703925,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-10",
+      "age": 0,
+      "active": 64291,
+      "size": 64291,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-10",
+      "age": 1,
+      "active": 1919,
+      "size": 64291,
+      "retention": 0.029848656888211415,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-10",
+      "age": 2,
+      "active": 878,
+      "size": 64291,
+      "retention": 0.013656654897264003,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-10",
+      "age": 3,
+      "active": 546,
+      "size": 64291,
+      "retention": 0.008492635050006999,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-10",
+      "age": 4,
+      "active": 549,
+      "size": 64291,
+      "retention": 0.008539297879952093,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-17",
+      "age": 0,
+      "active": 65264,
+      "size": 65264,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-17",
+      "age": 1,
+      "active": 1934,
+      "size": 65264,
+      "retention": 0.029633488600147095,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-17",
+      "age": 2,
+      "active": 907,
+      "size": 65264,
+      "retention": 0.013897401323853887,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-17",
+      "age": 3,
+      "active": 721,
+      "size": 65264,
+      "retention": 0.011047438097572934,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-24",
+      "age": 0,
+      "active": 65333,
+      "size": 65333,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-24",
+      "age": 1,
+      "active": 1837,
+      "size": 65333,
+      "retention": 0.02811749039535916,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-24",
+      "age": 2,
+      "active": 935,
+      "size": 65333,
+      "retention": 0.014311297506619932,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-31",
+      "age": 0,
+      "active": 62329,
+      "size": 62329,
+      "retention": 1.0,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-08-31",
+      "age": 1,
+      "active": 1932,
+      "size": 62329,
+      "retention": 0.030996807264676154,
+      "partial_first_week": false
+    },
+    {
+      "cohort": "2015-09-07",
+      "age": 0,
+      "active": 71205,
+      "size": 71205,
+      "retention": 1.0,
+      "partial_first_week": false
+    }
+  ],
+  "device_comparison": null,
+  "experiment": {
+    "a_n": 564577,
+    "b_n": 23524,
+    "a_rate": 0.025546559636683747,
+    "b_rate": 0.01785410644448223,
+    "difference": 0.007692453192201517,
+    "ci_low": 0.005873422353060636,
+    "ci_high": 0.009360028811460754,
+    "p_value": 1.7052807161559727e-13
+  }
+}
